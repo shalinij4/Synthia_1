@@ -1,0 +1,35 @@
+{
+  "dataset_id": "fb78c9de-976f-4722-be14-a66a0e97e56d",
+  "dataset_name": "CTGAN-all-1000",
+  "created_at": "2026-08-01T16:58:19.705540+00:00",
+  "n_records": 1000,
+  "columns": [
+    "gene_symbol",
+    "chromosome",
+    "variant_type",
+    "clinical_significance",
+    "disease",
+    "allele_frequency",
+    "inheritance_pattern"
+  ],
+  "model_type": "CTGAN",
+  "random_seed": 42,
+  "training_data_hash": "9540dc212aa8a4319788260d4deee488",
+  "timestamp": "2026-08-01T22:27:27.628789",
+  "algorithm_version": "1.0.0",
+  "hyperparameters": {
+    "epochs": 300,
+    "batch_size": 500
+  },
+  "discrete_columns": [
+    "gene_symbol",
+    "chromosome",
+    "variant_type",
+    "clinical_significance",
+    "disease",
+    "inheritance_pattern"
+  ],
+  "training_records": 70,
+  "quality_score": 0.4424502336772418,
+  "privacy_score": 0.6250328340629068
+}

@@ -1,0 +1,1001 @@
+gene_symbol,chromosome,variant_type,clinical_significance,disease,allele_frequency,inheritance_pattern
+F8,chr11,Deletion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr7,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HEXA,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.4737612106910826,Autosomal Dominant
+F8,chr15,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chrX,Duplication,Benign,Sickle Cell Disease,0.31213327628430276,X-linked
+DMD,chrX,Duplication,Benign,Cystic Fibrosis,0.031119869699698877,Autosomal Recessive
+DMD,chr15,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Likely Pathogenic,Sickle Cell Disease,0.2723841034009999,Autosomal Dominant
+F8,chr15,SNV,Benign,Sickle Cell Disease,0.2241873896166935,Autosomal Dominant
+HEXA,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.35739356446573367,Autosomal Recessive
+F8,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr7,SNV,VUS,Duchenne Muscular Dystrophy,0.4052868420386365,Autosomal Dominant
+DMD,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.26282573246068847,Autosomal Recessive
+CFTR,chr15,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.4083106148962561,Autosomal Recessive
+F8,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.47665343110256686,Autosomal Dominant
+DMD,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HEXA,chr15,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.4038486328644924,Autosomal Recessive
+HEXA,chrX,SNV,VUS,Cystic Fibrosis,0.49159183539692064,Autosomal Dominant
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.10420312202683712,Autosomal Dominant
+DMD,chr7,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HEXA,chr11,Deletion,Benign,Cystic Fibrosis,0.4940487159880931,Autosomal Dominant
+F8,chr15,Deletion,Benign,Sickle Cell Disease,0.2901718834803146,Autosomal Recessive
+F8,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+DMD,chr15,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.33214293805906303,Autosomal Dominant
+HEXA,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr7,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr11,Duplication,Benign,Sickle Cell Disease,0.48392879604802397,Autosomal Dominant
+HEXA,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chr7,Insertion,Benign,Sickle Cell Disease,0.43517838337799297,X-linked
+DMD,chr7,Duplication,VUS,Sickle Cell Disease,0.274937210501687,X-linked
+F8,chrX,Deletion,Benign,Sickle Cell Disease,0.19367886471228288,Autosomal Dominant
+DMD,chrX,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr11,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.36069789204515784,Autosomal Recessive
+HEXA,chr15,SNV,Benign,Cystic Fibrosis,0.27938776828734685,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Cystic Fibrosis,0.2951759042254923,Autosomal Recessive
+HEXA,chr7,SNV,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Insertion,VUS,Duchenne Muscular Dystrophy,0.40326480981604956,Autosomal Dominant
+CFTR,chr15,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.08850529844019753,Autosomal Dominant
+F8,chr7,Insertion,VUS,Duchenne Muscular Dystrophy,0.34741726918532984,Autosomal Recessive
+F8,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.4826035829669252,Autosomal Dominant
+CFTR,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.3108196482938443,Autosomal Recessive
+F8,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.4120686274339439,X-linked
+HBB,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chr7,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,Insertion,Benign,Duchenne Muscular Dystrophy,0.4318258185144139,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.45202421443249935,X-linked
+CFTR,chr7,Insertion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.22343012088636935,Autosomal Recessive
+F8,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.08810620939736374,Autosomal Dominant
+HBB,chrX,SNV,VUS,Duchenne Muscular Dystrophy,0.4164918235427248,Autosomal Recessive
+CFTR,chr7,Duplication,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr7,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr7,SNV,Pathogenic,Sickle Cell Disease,0.3836116228822061,X-linked
+HBB,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.30598486232378475,Autosomal Dominant
+HEXA,chrX,Insertion,VUS,Cystic Fibrosis,0.17309159679712038,X-linked
+DMD,chr11,Duplication,VUS,Sickle Cell Disease,0.23536526908252997,Autosomal Recessive
+CFTR,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.4150497412016163,Autosomal Dominant
+F8,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.4334179978942035,Autosomal Recessive
+F8,chrX,Deletion,VUS,Sickle Cell Disease,0.058481127072126375,Autosomal Recessive
+CFTR,chr7,Deletion,Benign,Cystic Fibrosis,0.4543122408514616,Autosomal Dominant
+F8,chr7,SNV,Benign,Cystic Fibrosis,0.43516458492568066,Autosomal Recessive
+CFTR,chrX,SNV,VUS,Cystic Fibrosis,0.3182359464727818,Autosomal Dominant
+HEXA,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.31839240904075305,Autosomal Dominant
+HBB,chr15,Insertion,Likely Pathogenic,Cystic Fibrosis,0.44103548344848,Autosomal Recessive
+F8,chr11,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chrX,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.29805693589503884,Autosomal Dominant
+DMD,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.3953433268659641,Autosomal Dominant
+DMD,chr11,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr15,Insertion,VUS,Sickle Cell Disease,0.44070101004454293,Autosomal Dominant
+CFTR,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+CFTR,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.42308740718065047,Autosomal Recessive
+DMD,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.4456297686053894,Autosomal Recessive
+DMD,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.4094912593759813,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chr15,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2821490863648022,Autosomal Dominant
+DMD,chr15,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+DMD,chr7,Insertion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Deletion,Benign,Sickle Cell Disease,0.24191677424042152,Autosomal Dominant
+CFTR,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.4719355269345306,Autosomal Dominant
+F8,chr11,Insertion,VUS,Cystic Fibrosis,0.3806148771692429,Autosomal Dominant
+DMD,chrX,SNV,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr11,Insertion,Pathogenic,Sickle Cell Disease,0.41733186479929585,X-linked
+CFTR,chr7,Deletion,Benign,Sickle Cell Disease,0.42898292689487516,Autosomal Dominant
+HBB,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.06573443299032342,Autosomal Recessive
+DMD,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Duplication,Benign,Sickle Cell Disease,0.391176489379143,Autosomal Recessive
+DMD,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Sickle Cell Disease,0.2600140682136873,Autosomal Dominant
+DMD,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr11,Insertion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Deletion,Benign,Sickle Cell Disease,0.13899461505728658,Autosomal Dominant
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.17280470646897764,Autosomal Recessive
+F8,chr15,Insertion,VUS,Duchenne Muscular Dystrophy,0.32183747484022474,Autosomal Dominant
+HEXA,chrX,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chrX,SNV,VUS,Sickle Cell Disease,0.4754209781846448,X-linked
+HEXA,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.14588654507133772,X-linked
+HEXA,chr7,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Deletion,Benign,Sickle Cell Disease,0.4314339532698807,Autosomal Recessive
+F8,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.46979803595969893,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.2726957963887552,Autosomal Dominant
+DMD,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.28159086818669904,Autosomal Recessive
+F8,chr11,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.44394350592316023,X-linked
+F8,chr15,Deletion,VUS,Cystic Fibrosis,0.38511295660032385,Autosomal Dominant
+DMD,chr15,Insertion,Pathogenic,Sickle Cell Disease,0.43216811734199106,Autosomal Dominant
+F8,chrX,Duplication,Benign,Sickle Cell Disease,0.43085871172465673,Autosomal Dominant
+F8,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chr11,Insertion,Pathogenic,Sickle Cell Disease,0.30613190900071624,X-linked
+HBB,chr7,SNV,Benign,Duchenne Muscular Dystrophy,0.24969347872613212,X-linked
+F8,chrX,Duplication,Benign,Sickle Cell Disease,0.3649700447720402,Autosomal Recessive
+DMD,chr11,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chrX,SNV,Benign,Cystic Fibrosis,0.3584836049873981,Autosomal Dominant
+F8,chrX,SNV,Likely Pathogenic,Sickle Cell Disease,0.30249401076956683,Autosomal Dominant
+CFTR,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2908336756336949,Autosomal Dominant
+HEXA,chr7,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.40539595512298804,Autosomal Recessive
+DMD,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.330691552848117,Autosomal Recessive
+F8,chr7,Insertion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.3698549482724102,Autosomal Dominant
+F8,chr7,Duplication,Benign,Sickle Cell Disease,0.48727785054213035,Autosomal Dominant
+CFTR,chr7,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.39907226770956283,Autosomal Dominant
+HBB,chrX,Deletion,Benign,Sickle Cell Disease,0.4366959971096119,Autosomal Dominant
+DMD,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.4599523460828452,Autosomal Dominant
+HEXA,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,VUS,Sickle Cell Disease,0.3888582589002359,Autosomal Recessive
+F8,chrX,Duplication,Benign,Sickle Cell Disease,0.4093680137894221,Autosomal Recessive
+CFTR,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.4297066408670934,Autosomal Dominant
+HBB,chrX,SNV,Benign,Sickle Cell Disease,0.4361651104328189,Autosomal Dominant
+HEXA,chrX,Insertion,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chr15,Deletion,Pathogenic,Cystic Fibrosis,0.37422641118388383,Autosomal Dominant
+DMD,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.2591628522216484,X-linked
+DMD,chrX,SNV,Benign,Sickle Cell Disease,0.3980017560700239,Autosomal Recessive
+HBB,chr11,Deletion,Benign,Sickle Cell Disease,0.39795622387767743,Autosomal Recessive
+HBB,chr15,Insertion,Likely Pathogenic,Cystic Fibrosis,0.41695416524572754,Autosomal Recessive
+HBB,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.47000401363922617,Autosomal Dominant
+HEXA,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.2972682422835948,Autosomal Dominant
+HBB,chr11,Duplication,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chrX,SNV,Likely Pathogenic,Cystic Fibrosis,0.46594919126176026,Autosomal Dominant
+F8,chr11,Duplication,Likely Pathogenic,Sickle Cell Disease,0.3484610643979886,Autosomal Recessive
+CFTR,chr7,SNV,Benign,Sickle Cell Disease,0.0081823508262481,X-linked
+CFTR,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.2841381921003975,Autosomal Dominant
+F8,chr7,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.22015058250896136,Autosomal Dominant
+HBB,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.3548904782206845,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.2696377083193968,Autosomal Recessive
+CFTR,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HEXA,chr7,Deletion,Benign,Sickle Cell Disease,0.37904656256695063,X-linked
+HBB,chr7,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Deletion,VUS,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+CFTR,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.10294736482559252,Autosomal Recessive
+CFTR,chr15,Insertion,Pathogenic,Sickle Cell Disease,0.45795556151762035,Autosomal Dominant
+F8,chr11,Duplication,Benign,Sickle Cell Disease,0.0081823508262481,Autosomal Dominant
+DMD,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.3875332294384634,X-linked
+DMD,chr11,Deletion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chr11,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HEXA,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.3040433553890998,X-linked
+DMD,chrX,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,SNV,Pathogenic,Cystic Fibrosis,0.4762639097047278,Autosomal Dominant
+DMD,chr11,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Deletion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.30880069709554075,Autosomal Dominant
+HBB,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.05717332961316528,Autosomal Recessive
+CFTR,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.47828242615727357,Autosomal Recessive
+F8,chrX,Deletion,VUS,Sickle Cell Disease,0.37647495152212296,Autosomal Dominant
+F8,chr11,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.20743278917152713,X-linked
+DMD,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.20231762804255404,Autosomal Recessive
+CFTR,chr15,SNV,Pathogenic,Sickle Cell Disease,0.3295281407968723,X-linked
+HBB,chr7,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr7,Insertion,Likely Pathogenic,Sickle Cell Disease,0.48260501951812484,Autosomal Recessive
+HEXA,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr15,SNV,VUS,Sickle Cell Disease,0.4372651000436935,Autosomal Recessive
+CFTR,chrX,SNV,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chr15,SNV,VUS,Cystic Fibrosis,0.4284709584092564,X-linked
+HBB,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.31500606541047577,Autosomal Recessive
+HBB,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,SNV,VUS,Sickle Cell Disease,0.01257097882091203,Autosomal Dominant
+CFTR,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.2965939041281552,Autosomal Dominant
+CFTR,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,SNV,Benign,Sickle Cell Disease,0.3400457776016151,Autosomal Dominant
+CFTR,chr7,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chr7,Duplication,Likely Pathogenic,Cystic Fibrosis,0.4546957892206284,Autosomal Recessive
+HBB,chrX,Insertion,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chrX,Duplication,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chrX,SNV,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr15,Duplication,Benign,Sickle Cell Disease,0.37902172298685355,Autosomal Dominant
+DMD,chrX,Deletion,Benign,Cystic Fibrosis,0.34522051447841495,X-linked
+HEXA,chr7,Insertion,Likely Pathogenic,Cystic Fibrosis,0.221148758768837,Autosomal Dominant
+F8,chrX,Deletion,VUS,Cystic Fibrosis,0.40788939011120745,X-linked
+HBB,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Sickle Cell Disease,0.4663838506104511,Autosomal Dominant
+F8,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.1466025685387817,Autosomal Recessive
+CFTR,chr15,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr7,Deletion,Benign,Cystic Fibrosis,0.4201095798641709,Autosomal Dominant
+DMD,chr15,Duplication,VUS,Cystic Fibrosis,0.4313019093720191,Autosomal Dominant
+CFTR,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.29766524886926354,Autosomal Recessive
+DMD,chr11,Deletion,Benign,Sickle Cell Disease,0.41810250971108126,Autosomal Dominant
+DMD,chrX,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.45380878906224065,Autosomal Recessive
+F8,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.12041518733183515,Autosomal Dominant
+HBB,chr7,SNV,Benign,Sickle Cell Disease,0.2306239869570474,Autosomal Dominant
+DMD,chr11,Deletion,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.3197881033219749,Autosomal Dominant
+F8,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.24019435249596738,X-linked
+F8,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.27610095033468607,Autosomal Dominant
+HEXA,chr15,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.41744562777305677,Autosomal Dominant
+HBB,chr15,Deletion,VUS,Duchenne Muscular Dystrophy,0.37263120681106915,Autosomal Recessive
+HBB,chr15,Duplication,VUS,Duchenne Muscular Dystrophy,0.2879945162432947,X-linked
+F8,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.3833395935506218,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Cystic Fibrosis,0.20818522353306096,Autosomal Dominant
+F8,chr11,Duplication,VUS,Sickle Cell Disease,0.39415364314910606,Autosomal Dominant
+HEXA,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.43530555596314,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chr15,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,Insertion,Benign,Sickle Cell Disease,0.2756904331797505,Autosomal Recessive
+CFTR,chr11,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Duplication,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+CFTR,chrX,Duplication,Benign,Sickle Cell Disease,0.2940545584374966,Autosomal Dominant
+CFTR,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.256207969232611,Autosomal Recessive
+HBB,chr11,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.30613129831413827,X-linked
+F8,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr7,SNV,VUS,Sickle Cell Disease,0.38054863500576686,Autosomal Dominant
+DMD,chr7,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chr7,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.22748730562689648,Autosomal Recessive
+HEXA,chr11,Deletion,Likely Pathogenic,Sickle Cell Disease,0.25786519903208516,Autosomal Dominant
+CFTR,chrX,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HBB,chr11,SNV,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chrX,Duplication,VUS,Cystic Fibrosis,0.2880878106263845,Autosomal Recessive
+DMD,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.46933662219505695,X-linked
+DMD,chr11,Duplication,VUS,Sickle Cell Disease,0.41252255061018783,Autosomal Recessive
+HEXA,chr15,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.1357142040630592,Autosomal Dominant
+F8,chr7,Insertion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr7,SNV,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.28343053323942774,Autosomal Recessive
+HEXA,chr7,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,Pathogenic,Cystic Fibrosis,0.3922955424806148,X-linked
+F8,chr15,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.3103213702491694,Autosomal Recessive
+DMD,chrX,Insertion,Pathogenic,Sickle Cell Disease,0.2812694093771915,Autosomal Dominant
+HBB,chrX,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.4329911045629002,Autosomal Dominant
+F8,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.34492328331375877,Autosomal Recessive
+F8,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.24641785638754382,Autosomal Dominant
+DMD,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.41416622981042767,Autosomal Recessive
+CFTR,chr15,Duplication,Benign,Sickle Cell Disease,0.41443599127265507,Autosomal Dominant
+DMD,chr7,SNV,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chr11,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.3392749011905803,Autosomal Recessive
+F8,chr15,Deletion,VUS,Cystic Fibrosis,0.46819310583787044,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Benign,Cystic Fibrosis,0.3704033894316036,Autosomal Recessive
+F8,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.3743698691207323,Autosomal Recessive
+DMD,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.26577357886352704,Autosomal Recessive
+CFTR,chr15,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr7,SNV,Pathogenic,Sickle Cell Disease,0.30739149437437885,Autosomal Recessive
+F8,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.4757823950244277,Autosomal Dominant
+HBB,chrX,SNV,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr7,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.39621253695144165,Autosomal Dominant
+HEXA,chr15,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Benign,Sickle Cell Disease,0.21175574954557297,Autosomal Dominant
+F8,chrX,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr11,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr7,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.22626364691162476,Autosomal Dominant
+HEXA,chrX,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr15,Duplication,Benign,Cystic Fibrosis,0.4484518788376491,Autosomal Dominant
+F8,chr11,Duplication,Likely Pathogenic,Sickle Cell Disease,0.36784346850513966,Autosomal Recessive
+HBB,chr7,Insertion,VUS,Cystic Fibrosis,0.4721116610729706,X-linked
+DMD,chrX,Insertion,Benign,Cystic Fibrosis,0.37380917129189917,Autosomal Dominant
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.3522498415974083,X-linked
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr7,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.35308057340219906,Autosomal Recessive
+CFTR,chrX,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.37248334331396254,Autosomal Recessive
+HBB,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr15,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.28271856010295393,X-linked
+DMD,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.09204000568365123,Autosomal Dominant
+HEXA,chr11,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,SNV,Likely Pathogenic,Cystic Fibrosis,0.45485353982416776,Autosomal Dominant
+HEXA,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Benign,Cystic Fibrosis,0.41918929511352243,Autosomal Dominant
+HEXA,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.40244411783671885,Autosomal Dominant
+HEXA,chr7,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Cystic Fibrosis,0.24471359062783288,Autosomal Dominant
+HBB,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Insertion,VUS,Sickle Cell Disease,0.26515766119054207,Autosomal Recessive
+HBB,chr15,Deletion,Likely Pathogenic,Cystic Fibrosis,0.232345994898404,Autosomal Dominant
+F8,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.40799686887391384,Autosomal Dominant
+CFTR,chr11,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr11,Insertion,Benign,Cystic Fibrosis,0.34106399121621217,X-linked
+DMD,chrX,Deletion,Benign,Cystic Fibrosis,0.48795000528764576,Autosomal Dominant
+F8,chr15,Deletion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr15,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.0081823508262481,Autosomal Recessive
+CFTR,chr11,Deletion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.1311565117666803,Autosomal Dominant
+CFTR,chrX,SNV,Likely Pathogenic,Cystic Fibrosis,0.36506379579011927,Autosomal Recessive
+HEXA,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr11,Insertion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.0081823508262481,Autosomal Recessive
+F8,chr11,Deletion,Benign,Cystic Fibrosis,0.3056481598546371,Autosomal Recessive
+DMD,chr15,SNV,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chrX,Deletion,VUS,Sickle Cell Disease,0.4812904023522655,Autosomal Recessive
+DMD,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.4807251464580496,X-linked
+F8,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.18491848619966428,Autosomal Recessive
+F8,chr15,Duplication,VUS,Cystic Fibrosis,0.40228743807366296,X-linked
+HBB,chr7,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.4259344734395776,Autosomal Dominant
+CFTR,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.4429288899198788,Autosomal Dominant
+DMD,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+CFTR,chr15,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.3553970220423395,Autosomal Dominant
+DMD,chrX,SNV,Benign,Sickle Cell Disease,0.45644595142839944,X-linked
+F8,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.2800745552166074,Autosomal Recessive
+DMD,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.31693855982046554,Autosomal Recessive
+CFTR,chrX,Duplication,Likely Pathogenic,Sickle Cell Disease,0.0081823508262481,Autosomal Recessive
+HEXA,chr15,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr7,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+CFTR,chr15,Deletion,Pathogenic,Cystic Fibrosis,0.47112448037039745,Autosomal Dominant
+F8,chr7,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chr7,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr15,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Insertion,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr7,Deletion,Likely Pathogenic,Cystic Fibrosis,0.2807153272590359,Autosomal Dominant
+HEXA,chrX,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr7,Duplication,Benign,Sickle Cell Disease,0.367410008082638,Autosomal Recessive
+F8,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.37087244775511163,Autosomal Recessive
+HEXA,chr15,Insertion,Benign,Cystic Fibrosis,0.18835268212750084,Autosomal Dominant
+F8,chr7,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.18295545482591294,X-linked
+DMD,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.48861384315779477,X-linked
+HBB,chr7,SNV,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Benign,Sickle Cell Disease,0.3550610729718239,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.2680085458470691,Autosomal Recessive
+HBB,chr11,Deletion,Benign,Sickle Cell Disease,0.32581659474986757,Autosomal Recessive
+F8,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.3771897637697978,Autosomal Recessive
+CFTR,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr7,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HBB,chr11,Deletion,Benign,Sickle Cell Disease,0.40557177324372307,Autosomal Dominant
+DMD,chr11,Insertion,Benign,Cystic Fibrosis,0.285163702694957,Autosomal Recessive
+F8,chrX,SNV,Benign,Sickle Cell Disease,0.47310282739503745,Autosomal Recessive
+F8,chr7,Duplication,Benign,Sickle Cell Disease,0.4329349548530406,Autosomal Recessive
+F8,chr11,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,SNV,VUS,Sickle Cell Disease,0.12969505789967745,Autosomal Recessive
+F8,chr7,Insertion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Duplication,VUS,Sickle Cell Disease,0.39594093696504673,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chrX,SNV,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Deletion,VUS,Sickle Cell Disease,0.3705364430456318,Autosomal Recessive
+F8,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chr7,Duplication,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chr7,Insertion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.0726913167351791,Autosomal Recessive
+CFTR,chr11,Insertion,Likely Pathogenic,Cystic Fibrosis,0.4739337480509551,Autosomal Dominant
+CFTR,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.43431995762711384,Autosomal Dominant
+F8,chrX,Deletion,Likely Pathogenic,Sickle Cell Disease,0.38261138360519414,Autosomal Dominant
+F8,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Deletion,Benign,Sickle Cell Disease,0.38366112179205686,X-linked
+CFTR,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.32263408838525626,Autosomal Dominant
+F8,chr15,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Benign,Cystic Fibrosis,0.4888288397865829,Autosomal Recessive
+DMD,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.40178524848951586,Autosomal Dominant
+HEXA,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,X-linked
+HEXA,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.3552990669946295,Autosomal Recessive
+HEXA,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.3774864493965022,Autosomal Recessive
+DMD,chrX,Insertion,VUS,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.4098985440286994,Autosomal Recessive
+DMD,chrX,Insertion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Sickle Cell Disease,0.12298478335720073,Autosomal Recessive
+DMD,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HBB,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.4136075805128207,Autosomal Recessive
+DMD,chr11,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.11685228188499434,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Cystic Fibrosis,0.16576595122712423,Autosomal Recessive
+F8,chr7,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.11310324153691943,Autosomal Recessive
+F8,chrX,Insertion,VUS,Sickle Cell Disease,0.4039418466754164,Autosomal Dominant
+HBB,chr11,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr7,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.0081823508262481,X-linked
+CFTR,chr15,Deletion,Likely Pathogenic,Cystic Fibrosis,0.19570229794142524,Autosomal Recessive
+F8,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.12471649715194133,Autosomal Dominant
+HBB,chr7,Insertion,Benign,Sickle Cell Disease,0.48679909015172423,X-linked
+DMD,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2954699988151832,Autosomal Recessive
+HBB,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HBB,chrX,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chrX,Insertion,Benign,Sickle Cell Disease,0.47964285094446873,Autosomal Dominant
+HEXA,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.10220694801909695,Autosomal Recessive
+HEXA,chr15,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr7,Duplication,Benign,Cystic Fibrosis,0.3217013466286408,Autosomal Dominant
+DMD,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.36624544582378765,Autosomal Dominant
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr11,Deletion,Likely Pathogenic,Sickle Cell Disease,0.38750395025677603,Autosomal Recessive
+DMD,chr11,Insertion,Benign,Duchenne Muscular Dystrophy,0.34663889538506476,Autosomal Dominant
+HEXA,chr15,Insertion,Likely Pathogenic,Cystic Fibrosis,0.4031135560963191,Autosomal Recessive
+HEXA,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.4558760834487531,Autosomal Dominant
+DMD,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HBB,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.4247961023703749,Autosomal Recessive
+CFTR,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HEXA,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.4631240567111855,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.0081823508262481,X-linked
+HBB,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.4835300180759136,Autosomal Recessive
+HEXA,chrX,Duplication,Benign,Sickle Cell Disease,0.23554589932297362,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.3719330894452179,Autosomal Dominant
+HBB,chr11,SNV,Benign,Sickle Cell Disease,0.28685707508921987,Autosomal Dominant
+CFTR,chrX,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chrX,Insertion,Benign,Cystic Fibrosis,0.4605485148306955,Autosomal Dominant
+F8,chrX,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr7,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chr11,SNV,Pathogenic,Cystic Fibrosis,0.18132752186112672,X-linked
+HBB,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+CFTR,chr7,Duplication,VUS,Sickle Cell Disease,0.47531513784475554,Autosomal Dominant
+HEXA,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.45184621169738615,Autosomal Dominant
+HBB,chr15,Insertion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.26119557050885633,Autosomal Dominant
+HEXA,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.476367265783144,Autosomal Recessive
+DMD,chrX,SNV,VUS,Sickle Cell Disease,0.3227550989218364,Autosomal Dominant
+CFTR,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.13388638502974035,Autosomal Recessive
+F8,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Deletion,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr15,Insertion,Benign,Cystic Fibrosis,0.2797051120420699,X-linked
+F8,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.22676008205127612,Autosomal Dominant
+HEXA,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.36818484110718064,Autosomal Dominant
+HBB,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr15,Deletion,Likely Pathogenic,Sickle Cell Disease,0.4511089044944555,Autosomal Dominant
+CFTR,chr11,SNV,VUS,Duchenne Muscular Dystrophy,0.4418387477935204,Autosomal Dominant
+DMD,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.3945073101732067,Autosomal Dominant
+F8,chrX,Duplication,Likely Pathogenic,Sickle Cell Disease,0.37086672155804884,X-linked
+HEXA,chr11,Insertion,VUS,Duchenne Muscular Dystrophy,0.4939590341489156,Autosomal Recessive
+HEXA,chrX,Duplication,Benign,Cystic Fibrosis,0.08918233946216367,X-linked
+HEXA,chr11,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.44024728608854674,X-linked
+HBB,chr11,Insertion,Benign,Sickle Cell Disease,0.1350716406154744,Autosomal Recessive
+DMD,chr15,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.20831920876750246,Autosomal Dominant
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chr15,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.26416596057770897,Autosomal Recessive
+F8,chr11,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HBB,chrX,SNV,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr15,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.25833918992968685,Autosomal Dominant
+DMD,chr11,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.4861936648296026,Autosomal Recessive
+F8,chr15,Insertion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+CFTR,chr7,SNV,Benign,Duchenne Muscular Dystrophy,0.4549764459602632,Autosomal Recessive
+HBB,chr7,Deletion,Likely Pathogenic,Cystic Fibrosis,0.0878643377667138,Autosomal Dominant
+DMD,chrX,Deletion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr15,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.48776775770575465,Autosomal Recessive
+DMD,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.04728626584299844,Autosomal Dominant
+HBB,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.4923882464206364,Autosomal Dominant
+DMD,chr11,SNV,Pathogenic,Sickle Cell Disease,0.47535513445447186,Autosomal Dominant
+F8,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.39050251596129665,Autosomal Recessive
+F8,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.18082730737462768,Autosomal Dominant
+CFTR,chr11,Duplication,Benign,Sickle Cell Disease,0.041077781050699494,Autosomal Dominant
+HEXA,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.33888746763312716,Autosomal Recessive
+HEXA,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.49255323378585814,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.25368016275856214,X-linked
+F8,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.11731863914793134,Autosomal Dominant
+HBB,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.33780776426160286,Autosomal Dominant
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.3651453193361359,Autosomal Dominant
+CFTR,chr7,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr15,SNV,Pathogenic,Sickle Cell Disease,0.3138105829951879,X-linked
+HEXA,chr15,Duplication,Likely Pathogenic,Sickle Cell Disease,0.2965325849152133,Autosomal Recessive
+CFTR,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.4496281010371853,X-linked
+CFTR,chr7,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chr11,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr11,Insertion,Benign,Sickle Cell Disease,0.3005091125911178,Autosomal Dominant
+HBB,chrX,SNV,VUS,Sickle Cell Disease,0.36339420751228857,Autosomal Dominant
+DMD,chr7,Deletion,Pathogenic,Cystic Fibrosis,0.4538257252448048,X-linked
+F8,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.37013595512444875,Autosomal Dominant
+DMD,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr7,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Insertion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.4594182514684109,Autosomal Recessive
+F8,chr11,Duplication,VUS,Sickle Cell Disease,0.4431826630430566,Autosomal Dominant
+HBB,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.23732766549769735,Autosomal Dominant
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.3575036374190205,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.30065116814286663,Autosomal Recessive
+F8,chr11,Insertion,VUS,Duchenne Muscular Dystrophy,0.2091795653893586,Autosomal Dominant
+CFTR,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr11,Duplication,Benign,Sickle Cell Disease,0.34592083572523336,Autosomal Recessive
+CFTR,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.3979262373302721,Autosomal Dominant
+HEXA,chr11,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.0081823508262481,X-linked
+HEXA,chr11,SNV,Benign,Cystic Fibrosis,0.31482721839792205,Autosomal Recessive
+F8,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.34204499501865526,Autosomal Dominant
+F8,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.30233757339654593,Autosomal Recessive
+DMD,chr15,Insertion,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chrX,SNV,Pathogenic,Cystic Fibrosis,0.449805736533646,Autosomal Dominant
+DMD,chr15,Deletion,Benign,Cystic Fibrosis,0.26723049675598026,Autosomal Dominant
+F8,chr7,SNV,Likely Pathogenic,Cystic Fibrosis,0.022629161485211727,Autosomal Recessive
+F8,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,Pathogenic,Cystic Fibrosis,0.3941041307378343,X-linked
+HBB,chr15,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.09158443468693239,Autosomal Dominant
+HBB,chr15,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.1559862995009065,Autosomal Recessive
+DMD,chrX,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.4806644764724227,Autosomal Recessive
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.0081823508262481,Autosomal Recessive
+CFTR,chrX,SNV,Benign,Cystic Fibrosis,0.33321387887754145,X-linked
+HBB,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.13534085533017542,Autosomal Dominant
+HEXA,chr11,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HBB,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.04700076239580536,X-linked
+HBB,chr15,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.38349185717664674,Autosomal Recessive
+F8,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chr15,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.38435608583829284,Autosomal Recessive
+DMD,chrX,SNV,Benign,Sickle Cell Disease,0.45099693990997836,Autosomal Dominant
+CFTR,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr15,SNV,Likely Pathogenic,Cystic Fibrosis,0.11940176159537663,Autosomal Recessive
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HBB,chrX,Insertion,Benign,Sickle Cell Disease,0.22606844502626539,Autosomal Recessive
+DMD,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.32958619690738405,Autosomal Dominant
+DMD,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.37947468756220293,Autosomal Dominant
+F8,chr15,Duplication,VUS,Cystic Fibrosis,0.36662984677790744,X-linked
+HBB,chr11,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Duplication,Benign,Cystic Fibrosis,0.44818493954180033,Autosomal Dominant
+HBB,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.3907096682644552,Autosomal Recessive
+HEXA,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2963677731075683,Autosomal Dominant
+DMD,chr7,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Insertion,Likely Pathogenic,Sickle Cell Disease,0.1364871149765029,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.3281680352941148,Autosomal Dominant
+HEXA,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.29389332080316466,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Sickle Cell Disease,0.4366657269236195,X-linked
+F8,chr15,Deletion,VUS,Duchenne Muscular Dystrophy,0.27882674769631005,Autosomal Recessive
+F8,chrX,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr11,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.33581955195498603,Autosomal Recessive
+F8,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.29932134564359025,Autosomal Dominant
+HBB,chrX,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,SNV,Pathogenic,Cystic Fibrosis,0.3492719301607782,Autosomal Dominant
+HBB,chr11,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HEXA,chr11,Duplication,Benign,Sickle Cell Disease,0.2660966690185387,Autosomal Dominant
+CFTR,chr15,Deletion,Likely Pathogenic,Sickle Cell Disease,0.3167865405382471,Autosomal Dominant
+CFTR,chrX,Insertion,VUS,Duchenne Muscular Dystrophy,0.196186572963628,Autosomal Dominant
+DMD,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.32512798386278197,Autosomal Recessive
+HBB,chrX,Deletion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr15,Duplication,VUS,Cystic Fibrosis,0.3863737726472276,X-linked
+F8,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.44888029512924676,X-linked
+CFTR,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Insertion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chr15,SNV,Likely Pathogenic,Cystic Fibrosis,0.4124028740140073,Autosomal Dominant
+DMD,chr15,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.20426865570713926,Autosomal Recessive
+HEXA,chr11,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.11548992631287626,X-linked
+F8,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.40081990389946937,Autosomal Dominant
+HEXA,chr15,Duplication,Benign,Sickle Cell Disease,0.3423000779954878,X-linked
+DMD,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+CFTR,chr11,Duplication,Benign,Sickle Cell Disease,0.3566275190684629,Autosomal Recessive
+HEXA,chr15,Insertion,Benign,Sickle Cell Disease,0.12279736550494652,Autosomal Recessive
+CFTR,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HBB,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.34597234518825526,Autosomal Dominant
+F8,chr11,Insertion,Benign,Sickle Cell Disease,0.20531858944116294,Autosomal Dominant
+HBB,chr15,Insertion,Benign,Duchenne Muscular Dystrophy,0.3472471296778357,X-linked
+CFTR,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.21660838124235118,Autosomal Recessive
+CFTR,chr15,Deletion,VUS,Duchenne Muscular Dystrophy,0.4308558353811257,X-linked
+HEXA,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.40688989276265497,Autosomal Recessive
+DMD,chr11,Duplication,Benign,Cystic Fibrosis,0.2611189273021256,X-linked
+DMD,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.038968877923216766,Autosomal Dominant
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.4269931773839495,Autosomal Dominant
+HEXA,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.22787673290041055,X-linked
+HEXA,chrX,Duplication,Benign,Sickle Cell Disease,0.44547526914403873,Autosomal Dominant
+F8,chr11,Deletion,Benign,Sickle Cell Disease,0.41011250374835095,X-linked
+HBB,chr15,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Cystic Fibrosis,0.47106036482211877,Autosomal Recessive
+HBB,chr11,Duplication,VUS,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr11,SNV,VUS,Cystic Fibrosis,0.310521828995985,Autosomal Dominant
+F8,chr11,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2029567496266266,X-linked
+CFTR,chr15,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.13404479759425247,Autosomal Dominant
+DMD,chr11,SNV,Benign,Duchenne Muscular Dystrophy,0.3362786542007455,Autosomal Dominant
+HEXA,chrX,Deletion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr15,Insertion,Likely Pathogenic,Sickle Cell Disease,0.3370929438062147,Autosomal Recessive
+HEXA,chr15,Deletion,Likely Pathogenic,Cystic Fibrosis,0.4216898213338456,Autosomal Dominant
+CFTR,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr7,Insertion,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chrX,Insertion,VUS,Sickle Cell Disease,0.4072037359952288,X-linked
+HEXA,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chr11,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr7,SNV,Likely Pathogenic,Cystic Fibrosis,0.06942277206245927,Autosomal Recessive
+HBB,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.4877372984998676,Autosomal Recessive
+HEXA,chr11,Duplication,Benign,Sickle Cell Disease,0.405288791643836,Autosomal Dominant
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.20642095043315525,Autosomal Dominant
+F8,chrX,Duplication,VUS,Sickle Cell Disease,0.354074246052124,Autosomal Dominant
+DMD,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.2933182642144921,X-linked
+DMD,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HEXA,chr15,SNV,Pathogenic,Sickle Cell Disease,0.4187256975027353,Autosomal Dominant
+F8,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.2965648506503399,Autosomal Dominant
+F8,chr7,SNV,Pathogenic,Cystic Fibrosis,0.47219270200267655,X-linked
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.2575950171121855,X-linked
+F8,chrX,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chrX,Insertion,Benign,Cystic Fibrosis,0.373571715063559,Autosomal Recessive
+F8,chr7,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr15,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Insertion,VUS,Duchenne Muscular Dystrophy,0.23215537829973018,Autosomal Dominant
+DMD,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+DMD,chr11,Insertion,VUS,Duchenne Muscular Dystrophy,0.47284776934971207,Autosomal Recessive
+F8,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr7,SNV,Benign,Cystic Fibrosis,0.44861158444695637,Autosomal Dominant
+HEXA,chr11,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.37972508761726637,Autosomal Dominant
+HBB,chrX,Duplication,Benign,Cystic Fibrosis,0.2364579336874766,X-linked
+HEXA,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HBB,chrX,Insertion,Benign,Cystic Fibrosis,0.42753253943894465,Autosomal Recessive
+F8,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.42664285519805234,Autosomal Dominant
+CFTR,chrX,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HBB,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.19854667851735186,Autosomal Dominant
+DMD,chr15,Deletion,VUS,Cystic Fibrosis,0.31048168515997954,Autosomal Dominant
+DMD,chr15,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+CFTR,chrX,SNV,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HBB,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr15,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chrX,SNV,Pathogenic,Cystic Fibrosis,0.47385388444516463,Autosomal Recessive
+F8,chr7,SNV,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,VUS,Cystic Fibrosis,0.49378514664693823,Autosomal Dominant
+F8,chr7,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Deletion,Benign,Sickle Cell Disease,0.2420312662909191,Autosomal Recessive
+DMD,chr7,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,SNV,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr11,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.31603674590290254,Autosomal Recessive
+F8,chrX,SNV,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr11,Duplication,VUS,Sickle Cell Disease,0.45859600412537527,Autosomal Recessive
+F8,chr11,Deletion,VUS,Duchenne Muscular Dystrophy,0.3893126789287744,Autosomal Dominant
+CFTR,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.49226871023923485,Autosomal Dominant
+F8,chr11,Deletion,Likely Pathogenic,Cystic Fibrosis,0.45892189602609346,Autosomal Dominant
+HEXA,chrX,Insertion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr11,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.18841405099609476,Autosomal Dominant
+CFTR,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.38424060008320604,Autosomal Recessive
+DMD,chrX,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.35838207497617885,Autosomal Dominant
+F8,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+HBB,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.28992682298579636,Autosomal Dominant
+F8,chr7,Deletion,Likely Pathogenic,Cystic Fibrosis,0.39606611674044684,Autosomal Dominant
+HEXA,chr7,Insertion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.2938370127404144,Autosomal Recessive
+DMD,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.2750228157835817,Autosomal Dominant
+F8,chr7,Deletion,VUS,Cystic Fibrosis,0.3906257245292236,Autosomal Recessive
+F8,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.4027946579317045,X-linked
+F8,chr15,Duplication,VUS,Duchenne Muscular Dystrophy,0.3382622910821526,Autosomal Dominant
+CFTR,chr7,SNV,Benign,Cystic Fibrosis,0.14839217203058155,Autosomal Dominant
+F8,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.3457141799361429,Autosomal Dominant
+HEXA,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr15,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chr15,SNV,Likely Pathogenic,Cystic Fibrosis,0.1343609761961057,Autosomal Recessive
+HBB,chr15,Deletion,Pathogenic,Sickle Cell Disease,0.3872201256493228,Autosomal Dominant
+HBB,chr7,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.18821330422959387,Autosomal Dominant
+F8,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.27454803050820814,Autosomal Recessive
+HBB,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr7,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.46823685044207,Autosomal Recessive
+CFTR,chr7,SNV,VUS,Cystic Fibrosis,0.4594749790390914,X-linked
+HBB,chrX,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,VUS,Duchenne Muscular Dystrophy,0.37976476829373007,X-linked
+HBB,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr11,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.40276035850343866,Autosomal Dominant
+DMD,chrX,Deletion,VUS,Sickle Cell Disease,0.14739983692886163,X-linked
+HEXA,chr15,SNV,VUS,Cystic Fibrosis,0.3327229151495366,Autosomal Recessive
+DMD,chr7,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chr7,Deletion,Benign,Sickle Cell Disease,0.36600531888653287,Autosomal Dominant
+F8,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.47047810793851763,Autosomal Dominant
+CFTR,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.23877260651102167,Autosomal Dominant
+HEXA,chrX,Deletion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr11,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Duplication,Likely Pathogenic,Cystic Fibrosis,0.27619285886097167,Autosomal Recessive
+CFTR,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.346526549385443,Autosomal Dominant
+DMD,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.29480114381697226,Autosomal Dominant
+CFTR,chr7,Deletion,Pathogenic,Cystic Fibrosis,0.3192248316747135,X-linked
+F8,chrX,Duplication,VUS,Cystic Fibrosis,0.12253522608411281,X-linked
+DMD,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.30319234180589655,X-linked
+F8,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.42251294331727896,Autosomal Recessive
+CFTR,chrX,SNV,Benign,Duchenne Muscular Dystrophy,0.48122303566179825,Autosomal Dominant
+HBB,chrX,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.1454299503164851,X-linked
+CFTR,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.46642746560100856,Autosomal Dominant
+HBB,chr11,Insertion,Pathogenic,Cystic Fibrosis,0.4863117104541203,Autosomal Recessive
+F8,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.4318986181767114,X-linked
+HEXA,chr11,SNV,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr11,Deletion,Likely Pathogenic,Sickle Cell Disease,0.20948947160755446,Autosomal Recessive
+F8,chrX,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr11,Duplication,Benign,Sickle Cell Disease,0.12783685211750734,X-linked
+HEXA,chr11,Insertion,VUS,Cystic Fibrosis,0.0081823508262481,Autosomal Dominant
+DMD,chr7,Duplication,Benign,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr11,Deletion,Likely Pathogenic,Cystic Fibrosis,0.4447051318856848,X-linked
+DMD,chr11,Insertion,Pathogenic,Duchenne Muscular Dystrophy,0.39539985671536154,Autosomal Dominant
+DMD,chr7,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+CFTR,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HBB,chrX,Duplication,VUS,Duchenne Muscular Dystrophy,0.39571317339251444,Autosomal Dominant
+F8,chr7,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr11,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,VUS,Cystic Fibrosis,0.41195023077247894,X-linked
+F8,chr15,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+CFTR,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.2798695982445115,Autosomal Recessive
+HEXA,chrX,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr15,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr15,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.3651888049219458,Autosomal Dominant
+HBB,chrX,Duplication,Likely Pathogenic,Cystic Fibrosis,0.4763823873747191,X-linked
+F8,chr7,Duplication,Benign,Sickle Cell Disease,0.37197995692810615,Autosomal Recessive
+F8,chr7,Insertion,Benign,Sickle Cell Disease,0.3195593827668705,X-linked
+DMD,chrX,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chr7,SNV,Pathogenic,Sickle Cell Disease,0.3251524585819299,Autosomal Dominant
+F8,chr11,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chrX,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+HEXA,chrX,SNV,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.4772583379701202,Autosomal Recessive
+F8,chr7,Insertion,VUS,Duchenne Muscular Dystrophy,0.16120857443862263,X-linked
+DMD,chr7,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HEXA,chr7,Deletion,Pathogenic,Sickle Cell Disease,0.030460150224343424,Autosomal Dominant
+HEXA,chrX,Insertion,VUS,Duchenne Muscular Dystrophy,0.43510513006794826,Autosomal Dominant
+DMD,chr11,SNV,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chrX,Deletion,Pathogenic,Cystic Fibrosis,0.22471212942011054,Autosomal Dominant
+DMD,chr7,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chr11,SNV,Likely Pathogenic,Sickle Cell Disease,0.38298803544848903,Autosomal Recessive
+F8,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.1874743067471517,Autosomal Dominant
+HBB,chr7,Duplication,Likely Pathogenic,Cystic Fibrosis,0.1497573907338015,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.27753219982905636,Autosomal Recessive
+HEXA,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.22259100454281983,X-linked
+HBB,chr7,Deletion,Benign,Sickle Cell Disease,0.38271472489248504,Autosomal Recessive
+F8,chr11,Deletion,VUS,Sickle Cell Disease,0.11424908658296692,Autosomal Recessive
+HBB,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chr11,SNV,VUS,Sickle Cell Disease,0.4450331084058129,Autosomal Recessive
+HBB,chr15,Duplication,Benign,Sickle Cell Disease,0.47554322545139305,Autosomal Dominant
+F8,chr7,Deletion,Benign,Cystic Fibrosis,0.4251025536785023,Autosomal Dominant
+HBB,chrX,Insertion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chrX,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.31324366494003725,X-linked
+CFTR,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+HEXA,chr7,Deletion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+F8,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr11,SNV,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+HEXA,chr7,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chr7,Deletion,Likely Pathogenic,Cystic Fibrosis,0.22254036681235548,Autosomal Dominant
+HBB,chrX,Insertion,VUS,Duchenne Muscular Dystrophy,0.37164355012067485,Autosomal Recessive
+F8,chr7,Duplication,VUS,Cystic Fibrosis,0.44194106696279994,X-linked
+HBB,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.057106106894928454,Autosomal Dominant
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.2102414011261201,Autosomal Dominant
+DMD,chr15,Insertion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr7,SNV,VUS,Duchenne Muscular Dystrophy,0.3956269820194433,Autosomal Dominant
+HEXA,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.38838687898738716,X-linked
+DMD,chr7,SNV,Likely Pathogenic,Duchenne Muscular Dystrophy,0.489009607612727,Autosomal Recessive
+DMD,chrX,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.2662905493739333,Autosomal Dominant
+F8,chrX,Insertion,Benign,Sickle Cell Disease,0.22132673853879048,Autosomal Recessive
+F8,chr7,Duplication,Pathogenic,Cystic Fibrosis,0.1314343882436565,Autosomal Dominant
+F8,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.33535739283630317,Autosomal Dominant
+CFTR,chr11,Deletion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,SNV,Pathogenic,Sickle Cell Disease,0.35699406492933466,Autosomal Recessive
+HBB,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.3248403177949338,Autosomal Recessive
+CFTR,chrX,Deletion,VUS,Sickle Cell Disease,0.37601111266461484,Autosomal Dominant
+DMD,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,Deletion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+CFTR,chr7,Duplication,Benign,Cystic Fibrosis,0.3173040848472989,Autosomal Dominant
+DMD,chr7,Deletion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr11,Duplication,Likely Pathogenic,Sickle Cell Disease,0.0081823508262481,Autosomal Recessive
+CFTR,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+DMD,chrX,Deletion,VUS,Cystic Fibrosis,0.366575137283978,Autosomal Recessive
+DMD,chrX,SNV,VUS,Duchenne Muscular Dystrophy,0.35350943315770894,X-linked
+F8,chr11,Deletion,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Benign,Duchenne Muscular Dystrophy,0.20376383217353972,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.4886066496006598,Autosomal Recessive
+CFTR,chrX,SNV,Benign,Sickle Cell Disease,0.0081823508262481,Autosomal Dominant
+HBB,chr7,SNV,VUS,Cystic Fibrosis,0.41300012636985667,X-linked
+CFTR,chr7,SNV,Benign,Sickle Cell Disease,0.33012903630342827,Autosomal Recessive
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+CFTR,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.38880769408631677,Autosomal Dominant
+F8,chr15,SNV,Benign,Duchenne Muscular Dystrophy,0.4519841854193726,Autosomal Dominant
+DMD,chrX,Duplication,Benign,Duchenne Muscular Dystrophy,0.43092264905417754,Autosomal Dominant
+DMD,chr15,Duplication,Benign,Sickle Cell Disease,0.41490387184860034,Autosomal Recessive
+CFTR,chr15,Insertion,VUS,Sickle Cell Disease,0.4910246460992104,Autosomal Dominant
+HEXA,chrX,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.4525700822860886,X-linked
+F8,chrX,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.48615168081070786,Autosomal Recessive
+F8,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.3737260808608413,Autosomal Dominant
+DMD,chr7,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chr15,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.36402433747463864,X-linked
+HBB,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.467900049393144,Autosomal Recessive
+F8,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.39060227526114527,Autosomal Recessive
+DMD,chr15,SNV,VUS,Duchenne Muscular Dystrophy,0.3108050427658908,Autosomal Dominant
+DMD,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.12387352383766131,X-linked
+F8,chr15,Deletion,Likely Pathogenic,Cystic Fibrosis,0.4763625672886188,Autosomal Dominant
+F8,chr15,Deletion,Pathogenic,Duchenne Muscular Dystrophy,0.41921530223452813,Autosomal Dominant
+F8,chrX,Deletion,VUS,Duchenne Muscular Dystrophy,0.45397166692147894,Autosomal Dominant
+CFTR,chr7,Duplication,VUS,Sickle Cell Disease,0.4100570248404327,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.22968712825321574,Autosomal Recessive
+HEXA,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.4632313120000007,Autosomal Recessive
+DMD,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.21696888127596853,Autosomal Recessive
+F8,chr7,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chrX,Duplication,Benign,Cystic Fibrosis,0.4031482115438683,Autosomal Dominant
+F8,chrX,Duplication,VUS,Cystic Fibrosis,0.3869877342240951,Autosomal Recessive
+F8,chrX,Deletion,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+F8,chr15,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+DMD,chr7,Duplication,VUS,Cystic Fibrosis,0.4211658903374909,Autosomal Dominant
+DMD,chr7,Deletion,VUS,Cystic Fibrosis,0.2382949134605612,Autosomal Dominant
+F8,chrX,Deletion,Pathogenic,Sickle Cell Disease,0.23849990302666185,Autosomal Recessive
+DMD,chr7,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.299152657221711,Autosomal Dominant
+F8,chr11,SNV,Benign,Sickle Cell Disease,0.38546057210293305,Autosomal Dominant
+HBB,chr7,Deletion,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Pathogenic,Cystic Fibrosis,0.4928072333197733,Autosomal Recessive
+F8,chr7,Duplication,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.22511266200172197,Autosomal Recessive
+DMD,chr11,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Recessive
+DMD,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.42544675890673167,Autosomal Recessive
+CFTR,chr7,Deletion,VUS,Cystic Fibrosis,0.04965132041003967,Autosomal Dominant
+HEXA,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.28334333026115494,Autosomal Recessive
+F8,chr15,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.13088932642744733,Autosomal Recessive
+F8,chr7,Deletion,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+F8,chr11,Deletion,Benign,Cystic Fibrosis,0.41611878821562137,Autosomal Dominant
+CFTR,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.31164940242698325,Autosomal Dominant
+CFTR,chr15,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.2770356553668442,Autosomal Dominant
+F8,chrX,Deletion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.327866150999052,Autosomal Recessive
+CFTR,chr11,Insertion,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chrX,Insertion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HBB,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chr7,Duplication,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+HEXA,chr7,SNV,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr7,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr15,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+F8,chr11,Deletion,Pathogenic,Sickle Cell Disease,0.35810436857242156,Autosomal Recessive
+HBB,chr7,Duplication,Benign,Cystic Fibrosis,0.495262065858336,X-linked
+DMD,chrX,Insertion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,X-linked
+F8,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.3786291124638784,Autosomal Dominant
+HEXA,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+DMD,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.3509009632254944,Autosomal Recessive
+HEXA,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr7,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HEXA,chr7,Deletion,Benign,Sickle Cell Disease,0.3375858806887225,Autosomal Recessive
+HEXA,chr15,Deletion,Benign,Sickle Cell Disease,0.15023287954294084,Autosomal Dominant
+HBB,chr15,SNV,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr11,Deletion,VUS,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+HEXA,chrX,Duplication,Pathogenic,Cystic Fibrosis,0.3050275745503629,X-linked
+CFTR,chr11,Duplication,Likely Pathogenic,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chr11,Insertion,Likely Pathogenic,Duchenne Muscular Dystrophy,0.23581770710245845,Autosomal Recessive
+F8,chr11,SNV,Benign,Cystic Fibrosis,0.3695247492211104,X-linked
+F8,chr11,SNV,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+DMD,chrX,SNV,Benign,Cystic Fibrosis,0.3575109945654507,X-linked
+HBB,chr15,Insertion,Pathogenic,Cystic Fibrosis,0.2462199113835436,Autosomal Dominant
+HBB,chr7,Duplication,VUS,Duchenne Muscular Dystrophy,0.222273211119502,Autosomal Recessive
+F8,chr11,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.2848111237491021,Autosomal Dominant
+F8,chr7,SNV,VUS,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr15,Duplication,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr11,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Dominant
+F8,chr7,SNV,Benign,Sickle Cell Disease,0.3493060413695542,Autosomal Recessive
+HEXA,chr11,Insertion,Likely Pathogenic,Sickle Cell Disease,0.4781440311909504,Autosomal Recessive
+HEXA,chr15,SNV,Likely Pathogenic,Cystic Fibrosis,0.33865539727606103,Autosomal Recessive
+F8,chr7,Duplication,VUS,Sickle Cell Disease,0.4582422992972957,X-linked
+DMD,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.1939685598167878,Autosomal Recessive
+HEXA,chr15,SNV,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+DMD,chr7,Duplication,Likely Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+HBB,chr15,Deletion,Likely Pathogenic,Sickle Cell Disease,0.46794650508269026,Autosomal Dominant
+F8,chrX,Insertion,Pathogenic,Cystic Fibrosis,0.495262065858336,X-linked
+CFTR,chr11,Duplication,Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+CFTR,chr11,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,Autosomal Recessive
+F8,chr7,Deletion,Benign,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr11,Duplication,Likely Pathogenic,Sickle Cell Disease,0.4251480912714172,Autosomal Recessive
+DMD,chr11,Duplication,VUS,Sickle Cell Disease,0.40651791781161156,Autosomal Dominant
+HBB,chr7,Deletion,Likely Pathogenic,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr11,Duplication,Benign,Sickle Cell Disease,0.2794935348261354,Autosomal Dominant
+F8,chrX,Duplication,Pathogenic,Sickle Cell Disease,0.37118763818511036,Autosomal Dominant
+F8,chr7,SNV,Likely Pathogenic,Sickle Cell Disease,0.2084284236154586,X-linked
+HEXA,chr7,Duplication,VUS,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+HBB,chr11,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.47058434792046994,Autosomal Recessive
+DMD,chr11,Deletion,Benign,Sickle Cell Disease,0.44163899056482114,X-linked
+HBB,chr15,SNV,Pathogenic,Duchenne Muscular Dystrophy,0.495262065858336,X-linked
+F8,chr15,SNV,Pathogenic,Sickle Cell Disease,0.4357314339875804,Autosomal Recessive
+F8,chrX,Insertion,Benign,Cystic Fibrosis,0.495262065858336,Autosomal Dominant
+HBB,chr15,SNV,VUS,Duchenne Muscular Dystrophy,0.2710514008739067,Autosomal Dominant
+F8,chr15,Duplication,Pathogenic,Sickle Cell Disease,0.44806617540047117,Autosomal Recessive
+DMD,chr15,Duplication,Benign,Sickle Cell Disease,0.495262065858336,Autosomal Dominant
+F8,chr7,Duplication,Pathogenic,Duchenne Muscular Dystrophy,0.046037884130318715,Autosomal Recessive
+CFTR,chr15,Duplication,Pathogenic,Cystic Fibrosis,0.2507395798643932,Autosomal Recessive
